@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MSH ENTERPRISES: Expert contractor, business consulting, and social media services. Build, grow, and connect with us.">
+    <meta name="keywords" content="contractor services, business consulting, social media management, MSH ENTERPRISES">
+    <title>MSH ENTERPRISES - Contractor, Business & Social Media Services</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Roboto', sans-serif; }
+        .hero { background: url('hero-bg.jpg') no-repeat center center/cover; height: 100vh; display: flex; align-items: center; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.7); }
+        .navbar-brand img { height: 50px; }
+        .service-icon { font-size: 3rem; color: #007bff; margin-bottom: 15px; }
+        .testimonial { background: #f8f9fa; padding: 20px; border-radius: 10px; }
+        footer { background: #343a40; color: white; }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="your-logo.png" alt="MSH ENTERPRISES Logo"> MSH ENTERPRISES</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container text-center">
+            <h1 class="display-4">Welcome to MSH ENTERPRISES</h1>
+            <p class="lead">Your trusted partner for top-tier contractor services, business consulting, and social media management.</p>
+            <a href="#contact" class="btn btn-success btn-lg">Get a Quote</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2>About Us</h2>
+                    <p>MSH ENTERPRISES delivers excellence in construction, business strategy, and digital marketing. With a team of seasoned professionals, we turn visions into reality, ensuring quality, innovation, and results.</p>
+                    <ul>
+                        <li>Over 10 years of industry experience</li>
+                        <li>Certified contractors and consultants</li>
+                        <li>Proven track record in social media growth</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <img src="about-image.jpg" alt="Team at MSH ENTERPRISES" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Our Services</h2>
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-tools service-icon"></i>
+                    <h3>Contractor Services</h3>
+                    <p>Expert construction, renovations, and maintenance for residential and commercial projects.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-chart-line service-icon"></i>
+                    <h3>Business Consulting</h3>
+                    <p>Strategic planning, financial advice, and operational optimization to grow your business.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-share-alt service-icon"></i>
+                    <h3>Social Media Services</h3>
+                    <p>Content creation, audience engagement, and targeted campaigns to boost your online presence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Our Portfolio</h2>
+            <div class="row">
+                <div class="col-md-4"><img src="project1.jpg" alt="Contractor Project" class="img-fluid rounded"></div>
+                <div class="col-md-4"><img src="project2.jpg" alt="Business Case Study" class="img-fluid rounded"></div>
+                <div class="col-md-4"><img src="project3.jpg" alt="Social Media Campaign" class="img-fluid rounded"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">What Our Clients Say</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="testimonial">
+                        <p>"MSH ENTERPRISES transformed our home renovation project. Professional and timely!"</p>
+                        <cite>- John Doe, Homeowner</cite>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="testimonial">
+                        <p>"Their social media strategies doubled our engagement. Highly recommend!"</p>
+                        <cite>- Jane Smith, Business Owner</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Get In Touch</h4>
+                    <p><i class="fas fa-envelope"></i> info@msheenterprises.com</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Main St, Your City, State 12345</p>
+                </div>
+                <div class="col-md-6">
+                    <form action="https://formspree.io/f/your-form-id" method="POST">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container text-center">
+            <p>&copy; 2023 MSH ENTERPRISES. All rights reserved. | <a href="#" class="text-white">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
